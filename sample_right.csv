@@ -1,0 +1,10 @@
+order_id,customer,invoice_date,amount
+ORD-1001,Northwind Traders,2026-11-28,120.00
+ord-1002,Contoso Ltd,2026-11-29,89.50
+ORD-1003,Fabrikam Inc,2026-11-30,45.00
+ORD-1004,Adventure Works,2026-12-01,199.00
+ORD-1005,Tailspin Toys,2026-12-02,1050.75
+ORD-1007,Alpine Ski House,2026-12-03,64.00
+ORD-1008,Litware Inc,2026-12-04,15.00
+ORD-1010,Graphic Design Institute,2026-12-05,78.25
+ORD-1011,Proseware LLC,2026-12-06,-20.00

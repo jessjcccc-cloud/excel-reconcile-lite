@@ -1,0 +1,11 @@
+order_id,date,description,amount
+ORD-1001,2026-12-01,Stripe payout - Northwind Traders,120.00
+ORD-1002,2026-12-01,Stripe payout - Contoso Ltd,$89.50
+" ORD-1003 ",2026-12-02,PayPal payout - Fabrikam Inc,45.00
+ORD-1004,2026-12-03,Stripe payout - Adventure Works,210.00
+ORD-1005,2026-12-04,PayPal payout - Tailspin Toys,"1,050.75"
+ORD-1006,2026-12-05,Stripe payout - Wide World Importers,33.10
+ORD-1008,2026-12-06,Stripe payout - Litware Inc,15.00
+ORD-1008,2026-12-06,Stripe payout - Litware Inc (duplicate export),15.00
+ORD-1010,2026-12-07,Stripe payout - Graphic Design Institute,78.25
+ORD-1011,2026-12-08,PayPal payout - Proseware LLC,(20.00)
