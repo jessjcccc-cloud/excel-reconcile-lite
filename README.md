@@ -156,6 +156,15 @@ the full toolkit does all of that locally:
 - One-time $19 payment, no subscription
 - Crypto checkout supported: **BTC / LTC / SOL / USDT — no KYC**
 
+## Compare: Free Lite vs. Pro vs. All-Access Mega Bundle
+
+| Tier | What You Get | Price (One-Time) | Link |
+| --- | --- | --- | --- |
+| **Free Lite (This Repo)** | Single-file CSV diff & basic reconciliation CLI (MIT) | $0 | GitHub |
+| **Excel Reconciliation Pro Suite** | Multi-sheet `.xlsx` audit, fuzzy matching, styled Excel + HTML reports, double-click launchers | $19 | [Get on Shoppex](https://jess-dev-tools.myshoppex.io/product/excel-reconciliation-cleaning-automation-toolkit) |
+| **10-in-1 Python Automation Bundle** | All 10 offline Python finance, PDF, crypto & e-com suites (Value $227, Save 65%) | $79 | [Get on Shoppex](https://jess-dev-tools.myshoppex.io/product/all-access-8-in-1-offline-python-automation-bundle-v1-0-save-57-value-183) |
+| **All-Access Complete Mega Bundle v2.0** | Every offline Python suite + 5 n8n workflows + AI Coding + Shorts Studio + 1099-DA/DAC8 (Value $397, Save 68%) | $129 | [Get on Shoppex](https://jess-dev-tools.myshoppex.io/product/all-access-complete-mega-bundle-v2-0-every-offline-tool-n8n-workflow-129-value-397-save-68) |
+
 ## Disclaimer
 
 This tool compares the files you provide and is **not accounting advice**. Always review the results
